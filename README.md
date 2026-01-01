@@ -1,4 +1,4 @@
-# Hi there, I'm [sahadsc]! 👋
+# Hi there, I'm sahadsc! 👋
 ### 💊 Pharmacy Student | 💻 Aspiring Drug Discovery Scientist
 
 I am a B.Pharm undergraduate based in India with a passion for **Medicinal Chemistry** and **Cheminformatics**. I am currently building the bridge between wet-lab pharmacy and computational drug design (CADD).
@@ -19,17 +19,18 @@ My goal is to pursue research in **Novel Drug Delivery Systems (NDDS)** and **Sm
 ### 🔭 What I'm Working On
 * 🌱 **Learning:** Automating chemical data analysis with Python.
 * 🇨🇳 **Language:** Studying Mandarin Chinese (Target: HSK 4).
-* 🧪 **Research:** Investigating 
+* 🧪 **Research:** Investigating drugs .
 
 ---
 
 ### 📈 GitHub Stats
-
+![Your GitHub stats](https://github-readme-stats.vercel.app/api?username=sahadsc_HERE&show_icons=true&theme=radical)
 
 ---
 
 ### 📫 Connect with Me
-* sahadsc01@gmail.com
+* [LinkedIn Profile Link]
+* [Email Address]
 
 *"The lab of the future is hybrid: half test tubes, half code."*
 
